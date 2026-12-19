@@ -4,7 +4,7 @@
 
 I’m a bioinformatician at **Aarhus University Hospital** in Denmark. I like building tools that help people make sense of biological data, especially when they want to look at the evidence behind a result.
 
-Away from the keyboard, I’m into birding and model railways. If you’re a birder too, you might recognize the name of the first tool below.
+Away from the keyboard, I’m into birding and model railways.
 
 ### Selected bioinformatics projects
 
